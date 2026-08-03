@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Tiffany
 
-<!--
-**tiffanyjcallahan-hub/tiffanyjcallahan-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Operations leader, founder, and zero-to-one builder working at the intersection of operations, AI, product, and human connection.
 
-Here are some ideas to get you started:
+I'm currently building **Coré**, an early-stage Relationship Intelligence platform exploring how fragmented relationship data can be transformed into useful, explainable recommendations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working with
+
+AI-assisted product development · GitHub · Supabase · APIs & integrations · data architecture · rapid prototyping · workflow automation
+
+## Areas of focus
+
+AI-enabled operations · Relationship Intelligence · product strategy · operating systems · human-centered technology
+
+## Background
+
+Operations leadership across life sciences, biotechnology, healthcare, and multi-site organizations.
+
+## Links
+
+- Portfolio: [paste your Notion portfolio URL here]
+- LinkedIn: [paste your LinkedIn URL here]
