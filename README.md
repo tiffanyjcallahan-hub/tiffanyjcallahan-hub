@@ -4,7 +4,7 @@ Operations leader, founder, and zero-to-one builder working at the intersection 
 
 I'm currently building **Coré**, an early-stage Relationship Intelligence platform exploring how fragmented relationship data can be transformed into useful, explainable recommendations.
 
-## Currently working with
+## Tools & Technologies
 
 AI-assisted product development · GitHub · Supabase · APIs & integrations · data architecture · rapid prototyping · workflow automation
 
