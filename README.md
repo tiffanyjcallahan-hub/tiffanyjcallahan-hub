@@ -18,5 +18,5 @@ Operations leadership across life sciences, biotechnology, healthcare, and multi
 
 ## Links
 
-- Portfolio: [paste your Notion portfolio URL here]
-- LinkedIn: [paste your LinkedIn URL here]
+- Portfolio: [[paste your Notion portfolio URL here](https://welcome-to-core.notion.site/TIFFANY-CALLAHAN-38c0ceb29d4d824f987b015500ea8c65)]
+- LinkedIn: [paste your LinkedIn URL here](https://www.linkedin.com/in/tiffanyjcallahan/)
